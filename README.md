@@ -39,7 +39,7 @@ A fast, zero-external-C-library native **C++17 N-API** addon for Node.js to pars
 ## Installation
 
 ```bash
-npm install rawcore
+npm install @virenishere/rawcore
 ```
 
 ### Prerequisites
@@ -59,7 +59,7 @@ Because `rawcore` compiles a native C++17 addon on install via `node-gyp`, your 
 
 ```js
 const fs = require('fs');
-const raw = require('rawcore');
+const raw = require('@virenishere/rawcore');
 
 const filePath = './photo.DNG';
 
@@ -89,7 +89,7 @@ fs.writeFileSync('output.ppm', Buffer.concat([header, img.data]));
 
 ```js
 const sharp = require('sharp');
-const { decodeRaw } = require('rawcore');
+const { decodeRaw } = require('@virenishere/rawcore');
 
 async function convertDngToPng(inputPath, outputPath) {
   const { width, height, data } = decodeRaw(inputPath);

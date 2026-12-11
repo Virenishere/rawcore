@@ -1,15 +1,52 @@
 {
   "name": "rawcore",
   "version": "1.0.0",
-  "description": "",
+  "description": "Fast native C++17 RAW image decoder, metadata reader, and JPEG thumbnail extractor for Node.js",
   "main": "js/index.js",
+  "types": "index.d.ts",
+  "gypfile": true,
+  "files": [
+    "binding.gyp",
+    "cpp/",
+    "js/",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "node-gyp rebuild"
+    "install": "node-gyp rebuild",
+    "build": "node-gyp rebuild",
+    "release:patch": "npm version patch && npm publish",
+    "release:minor": "npm version minor && npm publish",
+    "release:major": "npm version major && npm publish"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "raw",
+    "dng",
+    "tiff",
+    "image",
+    "decoder",
+    "exif",
+    "thumbnail",
+    "demosaic",
+    "bayer",
+    "native",
+    "napi",
+    "cpp"
+  ],
+  "author": "Virender Prasad <virender288@gmail.com> (https://github.com/Virenishere)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Virenishere/rawcore.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Virenishere/rawcore/issues"
+  },
+  "homepage": "https://github.com/Virenishere/rawcore#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "type": "commonjs",
   "dependencies": {
     "node-addon-api": "^8.9.0"

@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Native build output
+build/
+
+# OS / Editor
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Logs
+npm-debug.log*
+
+# Test outputs & sample RAW/image files
+output.ppm
+thumb.jpg
+*.ppm
+*.RAW
+*.raw
+*.DNG
+*.dng
+*.CR2
+*.cr2
+*.CR3
+*.cr3
+*.NEF
+*.nef
+*.ARW
+*.arw
+*.tiff
+*.tif
